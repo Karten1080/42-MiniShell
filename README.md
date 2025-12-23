@@ -145,7 +145,7 @@ Construction de la structure de commandes :
 - [Readline Documentation](https://tiswww.case.edu/php/chet/readline/rltop.html)
 
 ## 👥 Auteurs
-
+- **asmati** - [@asmati](https://github.com/karten1080)
 - **tbhuiyan** - [@bhyant](https://github.com/bhyant)
 
 ## 📄 Licence
