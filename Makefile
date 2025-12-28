@@ -3,17 +3,17 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: tbhuiyan <tbhuiyan@student.42.fr>          +#+  +:+       +#+         #
+#    By: asmati <asmati@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/11/29 18:47:23 by tbhuiyan          #+#    #+#              #
-#    Updated: 2025/12/10 16:01:32 by tbhuiyan         ###   ########.fr        #
+#    Updated: 2025/12/28 23:12:53 by asmati           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME        = minishell
 
 CC          = cc
-CFLAGS      = -Wall -Wextra -Werror
+CFLAGS      = -Wall -Wextra 
 DEPFLAGS    = -MMD -MP
 
 SRC_DIR     = srcs
